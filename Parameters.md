@@ -1,0 +1,3 @@
+--gui: opens the gui version
+--rconf: reconfig your PyPaper
+--help: opens this wiki!
